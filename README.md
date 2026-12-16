@@ -1,16 +1,13 @@
-# Página personal
-
-Base estática para una página "Acerca de mí", en español y adaptable a móviles.
+# Hub personal de Bryan Avila
 
 ## Empezar
 
-Abre `index.html` en un navegador o usa la extensión Live Server de VS Code.
-No requiere instalar dependencias ni compilar.
+Abre `index.html` en un navegador o usa Live Server en VS Code. No requiere
+instalar dependencias ni compilar.
 
 ## Personalizar
 
-- Cambia "Tu nombre", la presentación y los textos de ejemplo en `index.html`.
-- Sustituye el espacio de la foto por una imagen tuya.
-- Actualiza el correo y los enlaces de GitHub y LinkedIn en la sección de contacto.
-- Reemplaza las tarjetas de ejemplo con tus proyectos y tecnologías.
-- Ajusta colores, tipografía y diseño en `styles.css`.
+- Actualiza las redes y el correo directamente en `index.html`.
+- Coloca el currículum en la raíz del proyecto con el nombre `cv-bryan-avila.pdf`.
+- Cambia el enlace de portafolio para dirigirlo a tus proyectos cuando estén listos.
+- Ajusta colores, nodos y composición en `styles.css`.
