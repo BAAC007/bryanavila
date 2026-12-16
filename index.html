@@ -7,83 +7,61 @@
       name="description"
       content="Portafolio, redes sociales y currículum de Bryan Avila."
     />
-    <title>Bryan Avila | Hub personal</title>
+    <meta name="theme-color" content="#05060d" />
+    <title>Bryan Avila | Sistema personal</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
+    <div class="cosmos" aria-hidden="true">
+      <div class="star-layer star-layer--small" data-depth="0.35"></div>
+      <div class="star-layer star-layer--medium" data-depth="0.7"></div>
+      <div class="star-layer star-layer--large" data-depth="1"></div>
+      <div class="shooting-stars"></div>
+    </div>
+
     <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="Bryan Avila, inicio">BA<span>/</span></a>
-      <p class="header-note">CENTRO DE CONEXIONES</p>
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Bryan Avila, inicio">BA<span>/</span></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="site-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <nav class="menu-panel" id="site-menu" aria-label="Navegación principal" hidden>
+        <ul class="menu-list" id="menu-list"></ul>
+      </nav>
     </header>
 
     <main id="contenido">
-      <section class="hub-section" id="inicio" aria-labelledby="hub-title">
-        <div class="hub-canvas">
-          <svg class="connections" viewBox="0 0 1000 650" preserveAspectRatio="none" aria-hidden="true">
-            <line x1="500" y1="325" x2="150" y2="155" />
-            <line x1="500" y1="325" x2="215" y2="525" />
-            <line x1="500" y1="325" x2="845" y2="165" />
-            <line x1="500" y1="325" x2="830" y2="500" />
-            <line x1="500" y1="325" x2="500" y2="72" />
-          </svg>
-          <div class="hub-axis" aria-hidden="true"></div>
-          <div class="hub-ring ring-outer" aria-hidden="true"></div>
-          <div class="hub-ring ring-inner" aria-hidden="true"></div>
-
-          <div class="hub-core">
-            <h1 id="hub-title">Bryan<br /><span>Avila</span></h1>
-            <span class="core-point" aria-hidden="true"></span>
+      <section class="universe-section" id="inicio" aria-labelledby="planet-title">
+        <div class="solar-system" id="solar-system">
+          <div class="orbit-rings" id="orbit-rings" aria-hidden="true"></div>
+          <div class="central-planet">
+            <h1 id="planet-title"><span>Bryan</span><span class="name-accent">Avila</span></h1>
           </div>
-
-          <a class="hub-node node-portfolio" href="#portafolio">
-            <span class="node-copy"><strong>PORTAFOLIO</strong><small>Proyectos</small></span>
-          </a>
-          <a
-            class="hub-node node-github"
-            href="https://github.com/BAAC007"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span class="node-symbol" aria-hidden="true">GH</span>
-            <span class="node-copy"><strong>GITHUB</strong><small>Repositorios</small></span>
-          </a>
-          <a
-            class="hub-node node-linkedin"
-            href="https://www.linkedin.com/in/bryanavilacastro/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span class="node-symbol" aria-hidden="true">in</span>
-            <span class="node-copy"><strong>LINKEDIN</strong><small>Conectemos</small></span>
-          </a>
-          <a class="hub-node node-cv" href="cv-bryan-avila.pdf" download>
-            <span class="node-symbol" aria-hidden="true">CV</span>
-            <span class="node-copy"><strong>CURRÍCULUM</strong><small>Descargar PDF</small></span>
-          </a>
-          <a class="hub-node node-email" href="mailto:bryavila01@outlook.com">
-            <span class="node-symbol" aria-hidden="true">@</span>
-            <span class="node-copy"><strong>EMAIL</strong><small>Escríbeme</small></span>
-          </a>
+          <ul class="orbiters" id="orbiters" aria-label="Redes, proyectos y currículum"></ul>
         </div>
       </section>
 
       <section class="portfolio-preview" id="portafolio" aria-labelledby="portfolio-title">
-        <div>
-          <p class="eyebrow">PORTAFOLIO</p>
-          <h2 id="portfolio-title">Proyectos <span>en camino.</span></h2>
-        </div>
-        <a href="https://github.com/BAAC007?tab=repositories" target="_blank" rel="noreferrer">
-          Ver repositorios
-        </a>
+        <p class="eyebrow">PORTAFOLIO</p>
+        <h2 id="portfolio-title">Proyectos <span>en camino.</span></h2>
       </section>
     </main>
 
     <footer class="site-footer">
       <a class="brand" href="#inicio" aria-label="Volver al inicio">BA<span>/</span></a>
       <p>BRYAN AVILA <span>·</span> 2026</p>
-      <a href="mailto:bryavila01@outlook.com">CONTACTO</a>
     </footer>
   </body>
 </html>
