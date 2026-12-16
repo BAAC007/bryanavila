@@ -71,14 +71,12 @@ a:focus-visible {
 }
 
 .brand span,
-.header-note span,
 .site-footer p span {
   color: var(--blue);
 }
 
 .header-note,
 .site-footer,
-.scene-caption,
 .eyebrow {
   font-family: var(--mono);
   font-size: 0.65rem;
@@ -201,14 +199,6 @@ a:focus-visible {
   text-align: center;
 }
 
-.core-kicker {
-  margin-bottom: 0.65rem;
-  color: #aab8ff;
-  font-family: var(--mono);
-  font-size: 0.53rem;
-  letter-spacing: 0.13em;
-}
-
 .hub-core h1 {
   margin: 0;
   font-size: 2.45rem;
@@ -219,22 +209,6 @@ a:focus-visible {
 
 .hub-core h1 span {
   color: #91a4ff;
-}
-
-.hub-core p {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  margin: 0.8rem 0 0;
-  color: #c0c4d2;
-  font-size: 0.61rem;
-}
-
-.hub-core p i {
-  width: 3px;
-  height: 3px;
-  border-radius: 50%;
-  background: #7790ff;
 }
 
 .core-point {
@@ -254,7 +228,7 @@ a:focus-visible {
   display: grid;
   width: 184px;
   min-height: 68px;
-  grid-template-columns: 35px 1fr 12px;
+  grid-template-columns: 35px 1fr;
   align-items: center;
   gap: 10px;
   padding: 10px 12px;
@@ -273,6 +247,7 @@ a:focus-visible {
 .node-portfolio {
   top: 18%;
   left: 10%;
+  grid-template-columns: 1fr;
 }
 
 .node-github {
@@ -322,24 +297,6 @@ a:focus-visible {
   font-size: 0.65rem;
 }
 
-.node-arrow {
-  align-self: start;
-  color: var(--blue);
-  font-size: 0.8rem;
-}
-
-.scene-caption {
-  display: flex;
-  width: min(1420px, 100%);
-  justify-content: space-between;
-  margin: 12px auto 0;
-  color: #747a86;
-}
-
-.scene-caption span {
-  color: var(--blue);
-}
-
 .portfolio-preview {
   display: flex;
   width: min(1120px, calc(100% - 72px));
@@ -372,11 +329,6 @@ a:focus-visible {
 .site-footer > a:last-child {
   font-family: var(--mono);
   font-size: 0.7rem;
-}
-
-.portfolio-preview > a span,
-.site-footer > a:last-child span {
-  color: var(--blue);
 }
 
 .site-footer {
@@ -488,10 +440,6 @@ a:focus-visible {
     font-size: 0.61rem;
   }
 
-  .scene-caption {
-    font-size: 0.57rem;
-  }
-
   .portfolio-preview {
     width: calc(100% - 40px);
     margin: 65px auto 60px;
@@ -517,7 +465,7 @@ a:focus-visible {
   }
 
   .hub-node {
-    grid-template-columns: 29px 1fr 10px;
+    grid-template-columns: 29px 1fr;
     gap: 6px;
     padding: 8px 6px;
   }
